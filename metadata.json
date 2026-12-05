@@ -1,6 +1,0 @@
-{
-  "name": "The Second Outstanding School — المدرسة الثانية المتميزة",
-  "description": "Bilingual (Arabic/English) full-stack school portal for Grade 2 (Sections A, B, C) with daily assignments, searchable archive, school news, weekly and exam schedules, real-time notifications, optional student registration, PWA offline support, and a role-based admin panel.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
